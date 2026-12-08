@@ -87,6 +87,16 @@ export type SiteConfig = {
     description: string;
     bullets: string[];
   };
+  login: {
+    eyebrow: string;
+    title: string;
+    description: string;
+    audience: string;
+    emailLabel: string;
+    emailPlaceholder: string;
+    emailHint: string;
+    trustPoints: string[];
+  };
   heroMetrics: SiteMetric[];
   showcase: {
     eyebrow: string;
@@ -214,6 +224,20 @@ export const SITE_CONFIG: SiteConfig = {
       "Create tables for prompt packs, authors, and release notes",
       "Map paid members to content entitlements",
       "Replace placeholder sections with searchable library pages"
+    ]
+  },
+  "login": {
+    "eyebrow": "Member login",
+    "title": "Open the prompt vault and keep discovery, access, and releases in one place.",
+    "description": "Sign in to reach saved packs, member-only drops, and the guided library experience.",
+    "audience": "Creators, teams, and members buying reusable AI workflows",
+    "emailLabel": "Membership email",
+    "emailPlaceholder": "member@studio.com",
+    "emailHint": "Use the email linked to your prompt-library membership.",
+    "trustPoints": [
+      "Members reach saved packs and new drops from one clean account surface.",
+      "Search, unlock state, and release cadence stay connected to the same login.",
+      "Support questions can route into the guide instead of a crowded help inbox."
     ]
   },
   "heroMetrics": [
